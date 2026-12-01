@@ -1,0 +1,46 @@
+{
+  "ticker": "👑 إطلاق FT Hub v3.0 Legend Edition — أصوات PS5 + شريط Mini Dock العائم + إشعارات ويندوز التلقائية + أداة التنظيف الذكي!",
+  "badge": "إصدار v3.0 🔥",
+  "accent": "#a855f7",
+  "action_label": "الموقع الرسمي",
+  "action_url": "https://family-team.netlify.app/",
+  "discord_url": "https://family-team.netlify.app/",
+  "items": [
+    {
+      "id": "ft-hub-v300",
+      "title": "إطلاق FT Hub v3.0 Legend Edition الرسمي!",
+      "body": "الآن يمكنك تشغيل الشريط المصغّر العائم (Mini Dock) للتحكم بكل تطبيقاتك من أي شاشة، مع أصوات واجهة PS5 الناعمة، إشعارات ويندوز التلقائية فور نزول أي تحديث، وأداة التنظيف الذكي وصيانة التطبيقات!",
+      "tag": "تحديث ضخم 🔥",
+      "date": "2026-12-02",
+      "color": "#a855f7",
+      "url": "https://github.com/yousefali20062005/ft-hub-app/releases/latest"
+    },
+    {
+      "id": "ft-translate-v140",
+      "title": "FT Translate Overlay v1.4.0 — دقة 99% بدون باند!",
+      "body": "محرك FT Ultra V3 مع ترجمة القوائم التلقائية (Alt+M) بصف كل كلمة، تعريب أسماء الشخصيات في الحوارات المتتابعة، وقاموس 500+ مصطلح ألعاب!",
+      "tag": "ألعاب 🎮",
+      "date": "2026-12-01",
+      "color": "#c084fc",
+      "url": "https://github.com/yousefali20062005/ft-translate-app/releases/latest"
+    },
+    {
+      "id": "ft-record-v452",
+      "title": "FT Record Studio APEX v4.5.2 — تصوير 120FPS فائق السلاسة",
+      "body": "تصوير ألعاب بدقة عالية بتشفير كرت الشاشة NVENC / AMF / QuickSync، مع Instant Replay لحفظ لقطاتك الأسطورية وعزل صوت الديسكورد بـ 14 ثيم زجاجي شفاف!",
+      "tag": "تصوير وبث 🎥",
+      "date": "2026-12-01",
+      "color": "#e11d48",
+      "url": "https://github.com/yousefali20062005/ft-record-app/releases/latest"
+    },
+    {
+      "id": "ft-suite-welcome",
+      "title": "حزمة تطبيقات Family Team الـ 6 مجانية 100% للجميع",
+      "body": "لانشر ماينكرافت، الأفلام والمسلسلات بدون إعلانات، موسيقى Hi-Fi 320kbps، خلفيات 4K حية، التصوير 120FPS، ومترجم الألعاب — كلهم بضغطة زر وتحديث تلقائي مدى الحياة!",
+      "tag": "مجتمع التيم 👑",
+      "date": "2026-12-01",
+      "color": "#22d3ee",
+      "url": "https://family-team.netlify.app/"
+    }
+  ]
+}
