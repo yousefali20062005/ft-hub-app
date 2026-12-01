@@ -9,7 +9,7 @@
 
 <br/>
 
-[![Download FT Hub for Windows](https://img.shields.io/badge/⬇%20Download%20FT%20Hub%20(Setup%20.exe)-v2.0.0-A855F7?style=for-the-badge&labelColor=0D0A18)](https://github.com/yousefali20062005/ft-hub-app/releases/latest/download/FT-Hub-Setup.exe)
+[![Download FT Hub for Windows](https://img.shields.io/badge/⬇%20Download%20FT%20Hub%20(Setup%20.exe)-v2.0.1-A855F7?style=for-the-badge&labelColor=0D0A18)](https://github.com/yousefali20062005/ft-hub-app/releases/latest/download/FT-Hub-Setup.exe)
 
 [![Family Team Website](https://img.shields.io/badge/🌐%20Family%20Team-Official%20Site-5865F2?style=for-the-badge&logoColor=white)](https://family-team.netlify.app/)
 [![FT Launcher](https://img.shields.io/badge/⛏%20FT%20Launcher-Minecraft-6366F1?style=for-the-badge&labelColor=0D0E14)](https://github.com/yousefali20062005/ft-launcher-app/releases/latest)
