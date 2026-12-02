@@ -1,16 +1,16 @@
 {
-  "ticker": "📺 جديد الآن داخل FT Hub v3.1: إطلاق FT Live TV v1.0.0 — مركز مباريات 17 بطولة عالمية + آلاف القنوات المفتوحة ومشغّل M3U/Xtream ونافذة عائمة فوق الألعاب!",
-  "badge": "تطبيق #7 🔥",
+  "ticker": "🔥 تحديث ضخم: FT Live TV v2.0.0 ARENA — 846 قناة رياضية مفتوحة وعالمية + شريط الأندية اللي تلعب الآن + 32 بطولة وإحصائيات وتشكيلات حية وجدول الترتيب!",
+  "badge": "v2.0 ARENA 🔥",
   "accent": "#10b981",
   "action_label": "الموقع الرسمي",
   "action_url": "https://family-team.netlify.app/",
   "discord_url": "https://family-team.netlify.app/",
   "items": [
     {
-      "id": "ft-live-tv-v100",
-      "title": "📺 إطلاق FT Live TV v1.0.0 رسمياً داخل FT Hub!",
-      "body": "التطبيق السابع في عائلة Family Team وصل! مركز مباريات لحظي لـ 17 بطولة عالمية وعربية بتوقيت بغداد، آلاف القنوات المفتوحة بدون إعلانات، مشغّل IPTV احترافي (M3U / Xtream Codes) مع Turbo HLS Proxy، ووضع التلفاز العائم فوق الألعاب (Alt+P)!",
-      "tag": "تطبيق جديد ⚽",
+      "id": "ft-live-tv-v200",
+      "title": "🔥 إطلاق FT Live TV v2.0.0 ARENA — أضخم تحديث رياضي!",
+      "body": "شريط مباشر يراويك فوراً يا نادي جاي يلعب هسه بأي مكان بالتطبيق، 32 بطولة لكل الرياضات (كرة قدم، NBA، UFC، فورمولا 1، تنس، NFL/NHL)، أكثر من 846 قناة رياضية مفتوحة و FAST عالمية (FIFA+، beIN XTRA، Golazo، العربية والعراقية)، إحصائيات وتشكيلات حية، وجدول ترتيب الدوريات!",
+      "tag": "تحديث ضخم ⚽",
       "date": "2026-12-02",
       "color": "#10b981",
       "url": "https://github.com/yousefali20062005/ft-live-tv-app/releases/latest"
@@ -41,15 +41,6 @@
       "date": "2026-12-01",
       "color": "#e11d48",
       "url": "https://github.com/yousefali20062005/ft-record-app/releases/latest"
-    },
-    {
-      "id": "ft-suite-welcome",
-      "title": "حزمة تطبيقات Family Team الـ 7 مجانية 100% للجميع",
-      "body": "لانشر ماينكرافت، الأفلام والمسلسلات، موسيقى Hi-Fi، خلفيات 4K حية، التصوير 120FPS، مترجم الألعاب، والبث المباشر FT Live TV — كلهم بضغطة زر وتحديث تلقائي مدى الحياة!",
-      "tag": "مجتمع التيم 👑",
-      "date": "2026-12-02",
-      "color": "#22d3ee",
-      "url": "https://family-team.netlify.app/"
     }
   ]
 }
