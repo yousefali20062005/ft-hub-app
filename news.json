@@ -1,46 +1,46 @@
-{
-  "ticker": "🔥 تحديث ضخم: FT Live TV v2.0.0 ARENA — 846 قناة رياضية مفتوحة وعالمية + شريط الأندية اللي تلعب الآن + 32 بطولة وإحصائيات وتشكيلات حية وجدول الترتيب!",
-  "badge": "v2.0 ARENA 🔥",
-  "accent": "#10b981",
+﻿{
+  "ticker": "🎉 إطلاق FT Party v1.0.0 — 16 لعبة جماعية 60FPS وفيزياء حقيقية أونلاين ببارتي ذكي ومشاهدين وطابور الفائز يبقى! متوفر الآن رسمياً داخل FT Hub v3.2.0!",
+  "badge": "FT Party 🎉",
+  "accent": "#ec4899",
   "action_label": "الموقع الرسمي",
   "action_url": "https://family-team.netlify.app/",
   "discord_url": "https://family-team.netlify.app/",
   "items": [
     {
-      "id": "ft-live-tv-v200",
-      "title": "🔥 إطلاق FT Live TV v2.0.0 ARENA — أضخم تحديث رياضي!",
-      "body": "شريط مباشر يراويك فوراً يا نادي جاي يلعب هسه بأي مكان بالتطبيق، 32 بطولة لكل الرياضات (كرة قدم، NBA، UFC، فورمولا 1، تنس، NFL/NHL)، أكثر من 846 قناة رياضية مفتوحة و FAST عالمية (FIFA+، beIN XTRA، Golazo، العربية والعراقية)، إحصائيات وتشكيلات حية، وجدول ترتيب الدوريات!",
-      "tag": "تحديث ضخم ⚽",
+      "id": "ft-party-v100",
+      "title": "🎉 إطلاق FT Party v1.0.0 — 16 لعبة جماعية 60FPS وفيزياء حقيقية!",
+      "body": "بلياردو 8-Ball بفيزياء 240Hz وسبين، دومنة عراقية (مقفولة/سحب/خشب)، طاولي ومحبوسة، شطرنج FIDE، هوكي هوائي، كونكت 4، لودو، طرنيب، تركس كومبلكس، هاند/كونكان، بصرة، أونو (10 لاعبين)، ارسم وخمّن، برا السالفة، مافيا، وإنسان حيوان نبات جماد بلاد — أونلاين بدون سيرفر + مشاهدين وطابور الفائز يبقى + بوتات ذكية!",
+      "tag": "تطبيق جديد 🔥",
       "date": "2026-12-02",
-      "color": "#10b981",
-      "url": "https://github.com/yousefali20062005/ft-live-tv-app/releases/latest"
+      "color": "#ec4899",
+      "url": "https://github.com/yousefali20062005/ft-party-app/releases/latest"
     },
     {
-      "id": "ft-hub-v310",
-      "title": "تحديث FT Hub v3.1.0 — حزمة الـ 7 تطبيقات الرسمية!",
-      "body": "تمت إضافة FT Live TV رسمياً بمتجر FT Hub وشريط البوسترات وشريط Mini Dock العائم مع تحكم كامل بالتشغيل والإيقاف والتحديث التلقائي!",
+      "id": "ft-hub-v320",
+      "title": "تحديث FT Hub v3.2.0 — حزمة الـ 8 تطبيقات الرسمية!",
+      "body": "تمت إضافة FT Party رسمياً داخل متجر FT Hub وشريط البوسترات الـ 8 وشريط Mini Dock العائم مع كشف تلقائي وتثبيت وتحديث بضغطة زر!",
       "tag": "تحديث FT Hub 👑",
       "date": "2026-12-02",
       "color": "#a855f7",
       "url": "https://github.com/yousefali20062005/ft-hub-app/releases/latest"
     },
     {
-      "id": "ft-translate-v140",
-      "title": "FT Translate Overlay v1.4.0 — دقة 99% بدون باند!",
-      "body": "محرك FT Ultra V3 مع ترجمة القوائم التلقائية (Alt+M) بصف كل كلمة، تعريب أسماء الشخصيات في الحوارات المتتابعة، وقاموس 500+ مصطلح ألعاب!",
+      "id": "ft-translate-v150",
+      "title": "FT Translate Overlay v1.5.0 — خيارات الحوار 2×2 تلقائياً!",
+      "body": "التعرف التلقائي الذكي على 4 خيارات الحوار (اليمين بصف اليمين واليسار بصف اليسار) + تحسين قراءة النصوص الملونة والمحددة بالأسود + محرك Microsoft Neural الاحتياطي!",
       "tag": "ألعاب 🎮",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "color": "#c084fc",
       "url": "https://github.com/yousefali20062005/ft-translate-app/releases/latest"
     },
     {
-      "id": "ft-record-v452",
-      "title": "FT Record Studio APEX v4.5.2 — تصوير 120FPS فائق السلاسة",
-      "body": "تصوير ألعاب بدقة عالية بتشفير كرت الشاشة NVENC / AMF / QuickSync، مع Instant Replay لحفظ لقطاتك الأسطورية وعزل صوت الديسكورد بـ 14 ثيم زجاجي شفاف!",
-      "tag": "تصوير وبث 🎥",
-      "date": "2026-12-01",
-      "color": "#e11d48",
-      "url": "https://github.com/yousefali20062005/ft-record-app/releases/latest"
+      "id": "ft-live-tv-v211",
+      "title": "🔥 FT Live TV v2.1.1 ARENA — البث المباشر ومركز المباريات العالمي!",
+      "body": "مركز مباريات لحظي لـ 32 بطولة رياضية، مئات القنوات المفتوحة المجانية بدون إعلانات، مشغّل IPTV احترافي (M3U / Xtream Codes)، ووضع التلفاز العائم فوق الألعاب (Alt+P)!",
+      "tag": "رياضة وبث ⚽",
+      "date": "2026-12-02",
+      "color": "#10b981",
+      "url": "https://github.com/yousefali20062005/ft-live-tv-app/releases/latest"
     }
   ]
 }
