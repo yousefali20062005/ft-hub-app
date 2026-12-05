@@ -1,11 +1,29 @@
 {
-  "ticker": "🔥 تحديث ضخم: FT Party v2.0.0 — 12 لعبة بواقعية Three.js 3D (بلياردو منظور الكيو 3D + الكوت العراقي بو 4 + دومنة وطاولي وشطرنج 3D) وواجهة سينمائية خارقة!",
-  "badge": "FT Party 3D 🔥",
-  "accent": "#ec4899",
+  "ticker": "⚡ جديد: FT Jisr v1.0.0 — انقل الصور والفيديوات والملفات بين جوالك والكمبيوتر بالواي فاي بمسح QR، بدون كيبل وبدون تطبيق على الجوال! متوفر الآن داخل FT Hub v3.5.0",
+  "badge": "FT Jisr ⚡",
+  "accent": "#7b2cf5",
   "action_label": "الموقع الرسمي",
   "action_url": "https://family-team.netlify.app/",
   "discord_url": "https://family-team.netlify.app/",
   "items": [
+    {
+      "id": "ft-jisr-v100",
+      "title": "⚡ إطلاق FT Jisr v1.0.0 — جسر الملفات بين الجوال والكمبيوتر!",
+      "body": "امسح QR بكاميرا الجوال وأرسل صور وفيديوات وملفات بأي حجم للكمبيوتر، نزّل ملفات الكمبيوتر على الجوال، وانقل النصوص والروابط بين الجهازين — على نفس الواي فاي وبدون أي تطبيق على الآيفون أو الأندرويد.",
+      "tag": "تطبيق جديد ⚡",
+      "date": "2026-12-05",
+      "color": "#7b2cf5",
+      "url": "https://github.com/yousefali20062005/ft-jisr-app/releases/latest"
+    },
+    {
+      "id": "ft-hub-v350",
+      "title": "تحديث FT Hub v3.5.0 — الحزمة صارت 9 تطبيقات!",
+      "body": "إضافة FT Jisr للمتجر مع كشف وتثبيت وتحديث تلقائي بضغطة زر.",
+      "tag": "تحديث FT Hub 👑",
+      "date": "2026-12-05",
+      "color": "#a855f7",
+      "url": "https://github.com/yousefali20062005/ft-hub-app/releases/latest"
+    },
     {
       "id": "ft-party-v200",
       "title": "🔥 إطلاق FT Party v2.0.0 — 3D Realism & Cinema Edition!",
@@ -14,15 +32,6 @@
       "date": "2026-12-02",
       "color": "#ec4899",
       "url": "https://github.com/yousefali20062005/ft-party-app/releases/latest"
-    },
-    {
-      "id": "ft-hub-v321",
-      "title": "تحديث FT Hub v3.2.1 — دعم كامل لـ FT Party v2.0 3D!",
-      "body": "تحديث بيانات وبوسترات الحزمة الرسمية الـ 8 داخل FT Hub مع كشف وتحديث تلقائي مباشر لـ FT Party v2.0.0 3D!",
-      "tag": "تحديث FT Hub 👑",
-      "date": "2026-12-02",
-      "color": "#a855f7",
-      "url": "https://github.com/yousefali20062005/ft-hub-app/releases/latest"
     },
     {
       "id": "ft-translate-v150",
