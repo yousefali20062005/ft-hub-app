@@ -1,46 +1,46 @@
 {
-  "ticker": "⚡ تحديث FT Cam v2.1.0 — صفر تكسير بالواي فاي + تأخير ~50ms فوري + الوضع العمودي الذكي + عزل AI حقيقي و 13 فلتر وجه متحرك!",
-  "badge": "FT Cam v2.1 ⚡",
-  "accent": "#06b6d4",
+  "ticker": "⚡ إطلاق FT Download v1.0.0 — مدير التحميلات الفائق حتى 16 جزءاً متوازياً + تحميل فيديوات 4K/MP3 + إضافة Chrome/Edge! جميع تطبيقات Family Team الـ 11 جاهزة داخل FT Hub v3.7.0!",
+  "badge": "FT Download ⚡",
+  "accent": "#3b82f6",
   "action_label": "الموقع الرسمي",
   "action_url": "https://family-team.netlify.app/",
   "discord_url": "https://family-team.netlify.app/",
   "items": [
     {
-      "id": "ft-cam-v210",
-      "title": "⚡ تحديث FT Cam v2.1.0 — صفر تكسير + استجابة فورية (~50ms) + وضع عمودي ذكي!",
-      "body": "إصلاح تكسير H.264 عبر تفعيل استرداد الباكتات RTX/NACK بالكامل، خفض تأخير الصورة إلى أجزاء من الثانية (Zero Jitter Buffer)، إضافة الوضع العمودي الذكي بدون قص ولا أطراف سوداء، والتبديل بين كل عدسات الجوال!",
-      "tag": "تحديث أداء ⚡",
+      "id": "ft-download-v100",
+      "title": "⚡ إطلاق FT Download v1.0.0 — مدير التحميلات الفائق من Family Team!",
+      "body": "بديل IDM العربي المجاني 100%: محرك Rust يقسّم الملفات حتى 16 اتصالاً متوازياً مع استئناف كامل، محمّل فيديو 4K و MP3 ليوتيوب وتيك توك وإنستغرام، إضافة لمتصفحات Chrome/Edge/Brave، حد سرعة للألعاب، جدولة، وفحص SHA-256!",
+      "tag": "تطبيق جديد ⚡",
       "date": "2026-12-07",
+      "color": "#3b82f6",
+      "url": "https://github.com/yousefali20062005/ft-download-app/releases/latest"
+    },
+    {
+      "id": "ft-cam-v210",
+      "title": "📷 تحديث FT Cam v2.1.0 — كاميرا الجوال اللاسلكية HD + فلاتر AI!",
+      "body": "امسح QR بكاميرا جوالك وحوّله فوراً إلى كاميرا ويب 1080p/60fps باسم FT Cam في Discord و OBS بدون تقطيع وبأقل تأخير، مع عزل خلفية بالذكاء الاصطناعي و 13 فلتر وجه AR متحرك.",
+      "tag": "تحديث 📷",
+      "date": "2026-12-06",
       "color": "#06b6d4",
       "url": "https://github.com/yousefali20062005/ft-cam-app/releases/latest"
     },
     {
-      "id": "ft-hub-v361",
-      "title": "تحديث FT Hub v3.6.1 — شعار FT Cam الجديد!",
-      "body": "تحديث شعار ومميزات FT Cam داخل متجر FT Hub مع التثبيت والتحديث التلقائي.",
-      "tag": "تحديث FT Hub 👑",
-      "date": "2026-12-06",
-      "color": "#06b6d4",
-      "url": "https://github.com/yousefali20062005/ft-hub-app/releases/latest"
-    },
-    {
       "id": "ft-jisr-v100",
-      "title": "⚡ إطلاق FT Jisr v1.0.0 — جسر الملفات بين الجوال والكمبيوتر!",
-      "body": "امسح QR بكاميرا الجوال وأرسل صور وفيديوات وملفات بأي حجم للكمبيوتر، نزّل ملفات الكمبيوتر على الجوال، وانقل النصوص والروابط بين الجهازين — بدون أي تطبيق على الجوال.",
+      "title": "📲 إطلاق FT Jisr v1.0.1 — جسر الملفات بين الجوال والكمبيوتر ⚡",
+      "body": "انقل صور وفيديوات وملفات بأي حجم بين الجوال والكمبيوتر بالواي فاي بمسح QR فقط بدون كيبل وبدون أي تطبيق على الجوال.",
       "tag": "أدوات ⚡",
       "date": "2026-12-05",
       "color": "#7b2cf5",
       "url": "https://github.com/yousefali20062005/ft-jisr-app/releases/latest"
     },
     {
-      "id": "ft-party-v200",
-      "title": "🔥 إطلاق FT Party v2.0.0 — 3D Realism & Cinema Edition!",
-      "body": "محرك Three.js 3D واقعي لـ 9 ألعاب: بلياردو 8-Ball، الكوت العراقي (بو 4) 3D، الدومنة العراقية 3D، الطاولي، الشطرنج، لودو، هوكي هوائي، كونكت 4، وأونو!",
-      "tag": "تحديث 3D 🎱",
-      "date": "2026-12-02",
-      "color": "#ec4899",
-      "url": "https://github.com/yousefali20062005/ft-party-app/releases/latest"
+      "id": "ft-suite-11",
+      "title": "👑 حزمة تطبيقات Family Team الرسمية الكاملة (11 تطبيقاً)",
+      "body": "11 تطبيقاً مجانياً 100% مصممة لمجتمع Family Team داخل FT Hub v3.7.0 مع تحديث تلقائي وحماية FTK4 الكاملة.",
+      "tag": "مجتمع التيم 👑",
+      "date": "2026-12-07",
+      "color": "#22d3ee",
+      "url": "https://family-team.netlify.app/"
     }
   ]
 }
