@@ -1,16 +1,16 @@
 {
-  "ticker": "💎 إطلاق FT Presence v1.0.0 — استوديو بروفايل وحالات ديسكورد السمائي بـ 0% باند + 19 متغيّراً حياً + رفع صور و GIF + أتمتة ذكية ومزامنة الميديا ومواقيت الصلاة! جميع تطبيقات Family Team الـ 12 جاهزة داخل FT Hub v3.8.0!",
-  "badge": "FT Presence 💎",
+  "ticker": "🚀 تحديث ضخم FT Presence v2.0 ULTRA — بحث فوري في +15,000 لعبة وتطبيق بدون Developer Portal + اسم مخصّص مباشر + كاشف ألعاب تلقائي + 29 متغيّراً حياً + تأثيرات نص متحركة ومزخرف خطوط! متوفر الآن داخل FT Hub!",
+  "badge": "FT Presence v2.0 💎",
   "accent": "#38bdf8",
   "action_label": "الموقع الرسمي",
   "action_url": "https://family-team.netlify.app/",
   "discord_url": "https://family-team.netlify.app/",
   "items": [
     {
-      "id": "ft-presence-v100",
-      "title": "💎 إطلاق FT Presence v1.0.0 — استوديو بروفايل ديسكورد السمائي من Family Team!",
-      "body": "تحكّم كامل بكل ما يظهر على بروفايل Discord بأمان 100% عبر Local IPC بدون توكن: دعم Playing/Listening/Watching/Competing، معاينة حية ببروفايلك الحقيقي، 19 متغيّراً حياً ({cpu}، {ram}، {time_12}، {weather}، {media_title}، {prayer_next})، رفع صور و GIF، عرض متحرك Slideshow، مشاركة قوالب FT-RPC، رادار البرامج والألعاب، Auto-AFK، مزامنة الميديا SMTC ومواقيت الصلاة والأذكار!",
-      "tag": "تطبيق جديد 💎",
+      "id": "ft-presence-v200",
+      "title": "🚀 تحديث FT Presence v2.0 ULTRA — تحكّم خارق بديسكورد بدون Developer Portal!",
+      "body": "بحث فوري في +15,000 لعبة وتطبيق رسمي بضغطة زر + اسم مخصّص مباشر + كاشف ألعاب تلقائي Auto-Game Overlay + حتى 6 عناصر قابلة للضغط + تأثيرات نص متحركة (آلة كاتبة، شريط متحرك، موجة صوتية) + مزخرف خطوط + 29 متغيّراً حياً ({cpu_bar}، {gpu}، {ping}، {net_down}، {hijri_date}) + 16 قالباً جاهزاً + لوحة تحليلات وسجل مباشر!",
+      "tag": "تحديث ضخم 💎",
       "date": "2026-12-13",
       "color": "#38bdf8",
       "url": "https://github.com/yousefali20062005/ft-presence-app/releases/latest"
